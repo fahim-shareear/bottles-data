@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Stainless Steel Bottle",
+    "capacity": "750ml",
+    "color": "Silver",
+    "price": 1200,
+    "weight": "320g",
+    "lifespan": "5–7 years",
+    "hotDrinkSafe": true,
+    "coldDrinkSafe": true,
+    "image": "https://example.com/images/aquapure-stainless.jpg"
+  },
+  {
+    "id": 2,
+    "name": "HydroMax Sports Bottle",
+    "capacity": "1L",
+    "color": "Blue",
+    "price": 850,
+    "weight": "180g",
+    "lifespan": "1–2 years",
+    "hotDrinkSafe": false,
+    "coldDrinkSafe": true,
+    "image": "https://example.com/images/hydromax-sports.jpg"
+  },
+  {
+    "id": 3,
+    "name": "EcoFresh Plastic Bottle",
+    "capacity": "500ml",
+    "color": "Green",
+    "price": 300,
+    "weight": "120g",
+    "lifespan": "6–12 months",
+    "hotDrinkSafe": false,
+    "coldDrinkSafe": true,
+    "image": "https://example.com/images/ecofresh-plastic.jpg"
+  },
+  {
+    "id": 4,
+    "name": "CrystalClear Glass Bottle",
+    "capacity": "600ml",
+    "color": "Transparent",
+    "price": 700,
+    "weight": "450g",
+    "lifespan": "Unlimited (if not broken)",
+    "hotDrinkSafe": true,
+    "coldDrinkSafe": true,
+    "image": "https://example.com/images/crystalclear-glass.jpg"
+  },
+  {
+    "id": 5,
+    "name": "ThermoGuard Insulated Bottle",
+    "capacity": "900ml",
+    "color": "Black",
+    "price": 1500,
+    "weight": "380g",
+    "lifespan": "4–6 years",
+    "hotDrinkSafe": true,
+    "coldDrinkSafe": true,
+    "image": "https://example.com/images/thermoguard-insulated.jpg"
+  }
+]
